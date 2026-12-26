@@ -33,8 +33,6 @@ einen Überblick verschaffen, sondern auch Störungen und Situationen erklären 
 - [travelynx.de](https://travelynx.de): Webanwendung zum Tracken und Auswerten von Reisen, inklusive Features wie Tracking von Freunden (soweit freigegeben), Übersichten über zurückgelegte Strecken, Entfernungen, Verspätungen, ...
 - [grahnert.de](https://grahnert.de): Archiv-Datenbank mit sämtlichen Fahrplandaten ab 1977
 - [fernbahn.de](https://fernbahn.de/datenbank): aktuelle (Soll-)Datenbank zum Fernverkehr der Deutschen Bahn mit Fahrplänen, Wagenreihungen, Ausstattungen etc. 
-- [bahn.guru](https://bahn.guru): Sparpreissuche für die "(Super-)Sparpreise" der DB
-- [direkt.bahn.guru](https://direkt.bahn.guru): Karte mit den per Fernbahn erreichbaren Städten Europas
 - [sparpreis.guru](https://sparpreis.guru): Bestpreissuche über einen Reisezeitraum, inklusive Urlaubsfinder und Karte der [Direktverbindungen](https://sparpreis.guru/direktverbindungen) ([Open Source](https://github.com/sparpreis-guru/sparpreis.guru))
 - [Bahnscanner](https://bahnscanner.de): vergleicht alle erreichbaren Bahnhöfe nach Preis, mit 30-Tage-Kalender
 - [Bahnsparer](https://bahnsparer.de): App für Preisvergleich, Preisalarm, Split-Tickets und Pünktlichkeitswerte ([Open Source](https://github.com/maxritter/bahnsparer))
