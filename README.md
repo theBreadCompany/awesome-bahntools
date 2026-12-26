@@ -12,6 +12,7 @@ einen Überblick verschaffen, sondern auch Störungen und Situationen erklären 
 ## Netz
 - [DB InfraGO Betriebsstellen](https://www.dbinfrago.com/web/schienennetz/betrieb/allgemeine-betriebsinformationen/betriebsstellen-12592996): Offizielle Liste über die Betriebsstellen der DB InfraGO
 - [Bahnseite.de](https://www.bahnseite.de/DS100/DS100_main.html) und [michaeldittrich.de](https://www.michaeldittrich.de/abkuerzungen/index.php): Übersicht der DS100 Betriebsstellenbezeichnungen
+- [IBNR-Verzeichnis](https://www.michaeldittrich.de/ibnr/index.php): Verzeichnis der internationalen Bahnhofsnummern (IBNR)
 - [DB Livemaps (strecken.info)](https://strecken-info.de/): Karte über die aktuellen Baustellen und Störungen im Netz der DB
 - [DB Infrastrukturregister](https://geoviewer.deutschebahn.com/maps/#/context/ISR/275618): Karte des Infrastrukturregisters mit Informationen zu Fahrwegen, Betriebsstellen, Bauwerken etc.
 - [DB Trassenfinder](https://trassenfinder.de/#/2/sgv?tab_id=1): Webtool zur Ermittlung von Routen zwischen den Betriebsstellen der DB.
@@ -34,6 +35,7 @@ einen Überblick verschaffen, sondern auch Störungen und Situationen erklären 
 - [travelynx.de](https://travelynx.de): Webanwendung zum Tracken und Auswerten von Reisen, inklusive Features wie Tracking von Freunden (soweit freigegeben), Übersichten über zurückgelegte Strecken, Entfernungen, Verspätungen, ...
 - [grahnert.de](https://grahnert.de): Archiv-Datenbank mit sämtlichen Fahrplandaten ab 1977
 - [fernbahn.de](https://fernbahn.de/datenbank): aktuelle (Soll-)Datenbank zum Fernverkehr der Deutschen Bahn mit Fahrplänen, Wagenreihungen, Ausstattungen etc. 
+- [reisezug-wagen.de](https://www.reisezug-wagen.de/wagendatenbank/index.php): private Datenbank zu einzelnen Reisezug-, Bahndienst- und Güterwagen
 - [sparpreis.guru](https://sparpreis.guru): Bestpreissuche über einen Reisezeitraum, inklusive Urlaubsfinder und Karte der [Direktverbindungen](https://sparpreis.guru/direktverbindungen) ([Open Source](https://github.com/sparpreis-guru/sparpreis.guru))
 - [Bahnscanner](https://bahnscanner.de): vergleicht alle erreichbaren Bahnhöfe nach Preis, mit 30-Tage-Kalender
 - [Bahnsparer](https://bahnsparer.de): App für Preisvergleich, Preisalarm, Split-Tickets und Pünktlichkeitswerte ([Open Source](https://github.com/maxritter/bahnsparer))
