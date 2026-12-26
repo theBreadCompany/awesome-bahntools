@@ -12,6 +12,7 @@ einen Überblick verschaffen, sondern auch Störungen und Situationen erklären 
 ## Netz
 - [DB InfraGO Betriebsstellen](https://www.dbinfrago.com/web/schienennetz/betrieb/allgemeine-betriebsinformationen/betriebsstellen-12592996): Offizielle Liste über die Betriebsstellen der DB InfraGO
 - [Bahnseite.de](https://www.bahnseite.de/DS100/DS100_main.html) und [michaeldittrich.de](https://www.michaeldittrich.de/abkuerzungen/index.php): Übersicht der DS100 Betriebsstellenbezeichnungen
+- [IBNR-Verzeichnis](https://www.michaeldittrich.de/ibnr/index.php): Verzeichnis der internationalen Bahnhofsnummern (IBNR)
 - [DB Livemaps (strecken.info)](https://strecken-info.de/): Karte über die aktuellen Baustellen und Störungen im Netz der DB
 - [DB Infrastrukturregister](https://geoviewer.deutschebahn.com/maps/#/context/ISR/275618): Karte des Infrastrukturregisters mit Informationen zu Fahrwegen, Betriebsstellen, Bauwerken etc.
 - [DB Trassenfinder](https://trassenfinder.de/#/2/sgv?tab_id=1): Webtool zur Ermittlung von Routen zwischen den Betriebsstellen der DB.
@@ -29,11 +30,18 @@ einen Überblick verschaffen, sondern auch Störungen und Situationen erklären 
 
 ## Sonstiges
 - [bahn.expert](https://bahn.expert): Webanwendung zur Übersicht über eine Vielzahl an Informationen wie Abfahrten, Zugläufen etc.
+- [DBF](https://dbf.finalrewind.org): inoffizieller Abfahrtsmonitor für Nah-, Regional- und Fernverkehr mit Zugläufen, Meldungen und Kartendarstellung ([Open Source](https://github.com/derf/db-fakedisplay))
+- [haltestelle.net](https://haltestelle.net): Live-Abfahrten mit Verspätungen für Haltestellen in ganz Deutschland, inklusive Bus, Straßenbahn und U-Bahn
 - [travelynx.de](https://travelynx.de): Webanwendung zum Tracken und Auswerten von Reisen, inklusive Features wie Tracking von Freunden (soweit freigegeben), Übersichten über zurückgelegte Strecken, Entfernungen, Verspätungen, ...
 - [grahnert.de](https://grahnert.de): Archiv-Datenbank mit sämtlichen Fahrplandaten ab 1977
 - [fernbahn.de](https://fernbahn.de/datenbank): aktuelle (Soll-)Datenbank zum Fernverkehr der Deutschen Bahn mit Fahrplänen, Wagenreihungen, Ausstattungen etc. 
-- [bahn.guru](https://bahn.guru): Sparpreissuche für die "(Super-)Sparpreise" der DB
-- [direkt.bahn.guru](https://direkt.bahn.guru): Karte mit den per Fernbahn erreichbaren Städten Europas
+- [reisezug-wagen.de](https://www.reisezug-wagen.de/wagendatenbank/index.php): private Datenbank zu einzelnen Reisezug-, Bahndienst- und Güterwagen
+- [sparpreis.guru](https://sparpreis.guru): Bestpreissuche über einen Reisezeitraum, inklusive Urlaubsfinder und Karte der [Direktverbindungen](https://sparpreis.guru/direktverbindungen) ([Open Source](https://github.com/sparpreis-guru/sparpreis.guru))
+- [Bahnscanner](https://bahnscanner.de): vergleicht alle erreichbaren Bahnhöfe nach Preis, mit 30-Tage-Kalender
+- [Bahnsparer](https://bahnsparer.de): App für Preisvergleich, Preisalarm, Split-Tickets und Pünktlichkeitswerte ([Open Source](https://github.com/maxritter/bahnsparer))
+- [sametrain.eu](https://sametrain.eu): vergleicht, was verschiedene Verkäufer (DB, ÖBB, ČD, PKP u. a.) für denselben Zug verlangen
+- [Station Reach](https://station-reach.eu): Karte aller ab einer Station erreichbaren Ziele, eingefärbt nach Reisezeit ([Open Source](https://github.com/ton-An/station_reach))
+- [Chronotrains](https://www.chronotrains.com/de): Karte der innerhalb einer wählbaren Reisezeit per Bahn erreichbaren Ziele in Europa
 - [bahnhofskatzen](https://bahnhofskatzen.de.cool): Karte für Bahnhofskatzen :3
 - [Bahn-Vorhersage](https://bahnvorhersage.de): Prognostiziert, ob ein Anschluss erreicht werden kann
   - stellt auch eine [JSON](https://bahnvorhersage.de/api/stations.json) über alle Stationen mit mit DS100 und EVA-Nummern weiteren Metadaten wie zugehörigen EVA-Nummern und Geo-Koordinaten zur Verfügung
