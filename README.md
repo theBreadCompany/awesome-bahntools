@@ -29,11 +29,17 @@ einen Überblick verschaffen, sondern auch Störungen und Situationen erklären 
 
 ## Sonstiges
 - [bahn.expert](https://bahn.expert): Webanwendung zur Übersicht über eine Vielzahl an Informationen wie Abfahrten, Zugläufen etc.
+- [DBF](https://dbf.finalrewind.org): inoffizieller Abfahrtsmonitor für Nah-, Regional- und Fernverkehr mit Zugläufen, Meldungen und Kartendarstellung ([Open Source](https://github.com/derf/db-fakedisplay))
 - [travelynx.de](https://travelynx.de): Webanwendung zum Tracken und Auswerten von Reisen, inklusive Features wie Tracking von Freunden (soweit freigegeben), Übersichten über zurückgelegte Strecken, Entfernungen, Verspätungen, ...
 - [grahnert.de](https://grahnert.de): Archiv-Datenbank mit sämtlichen Fahrplandaten ab 1977
 - [fernbahn.de](https://fernbahn.de/datenbank): aktuelle (Soll-)Datenbank zum Fernverkehr der Deutschen Bahn mit Fahrplänen, Wagenreihungen, Ausstattungen etc. 
 - [bahn.guru](https://bahn.guru): Sparpreissuche für die "(Super-)Sparpreise" der DB
 - [direkt.bahn.guru](https://direkt.bahn.guru): Karte mit den per Fernbahn erreichbaren Städten Europas
+- [sparpreis.guru](https://sparpreis.guru): Bestpreissuche über einen Reisezeitraum, inklusive Urlaubsfinder und Karte der [Direktverbindungen](https://sparpreis.guru/direktverbindungen) ([Open Source](https://github.com/sparpreis-guru/sparpreis.guru))
+- [Bahnscanner](https://bahnscanner.de): vergleicht alle erreichbaren Bahnhöfe nach Preis, mit 30-Tage-Kalender
+- [Bahnsparer](https://bahnsparer.de): App für Preisvergleich, Preisalarm, Split-Tickets und Pünktlichkeitswerte ([Open Source](https://github.com/maxritter/bahnsparer))
+- [Station Reach](https://station-reach.eu): Karte aller ab einer Station erreichbaren Ziele, eingefärbt nach Reisezeit ([Open Source](https://github.com/ton-An/station_reach))
+- [Chronotrains](https://www.chronotrains.com/de): Karte der innerhalb einer wählbaren Reisezeit per Bahn erreichbaren Ziele in Europa
 - [bahnhofskatzen](https://bahnhofskatzen.de.cool): Karte für Bahnhofskatzen :3
 - [Bahn-Vorhersage](https://bahnvorhersage.de): Prognostiziert, ob ein Anschluss erreicht werden kann
   - stellt auch eine [JSON](https://bahnvorhersage.de/api/stations.json) über alle Stationen mit mit DS100 und EVA-Nummern weiteren Metadaten wie zugehörigen EVA-Nummern und Geo-Koordinaten zur Verfügung
